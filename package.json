@@ -1,0 +1,23 @@
+{
+    "name": "merbivore-soft-rs",
+    "displayName": "Merbivore Soft",
+    "description": "A custom VS Code theme based on RStudio's Merbivore Soft",
+    "version": "0.0.1",
+    "publisher": "OneWay101",
+    "engines": {
+        "vscode": "^1.50.0"
+    },
+    "categories": [
+        "Themes"
+    ],
+    "contributes": {
+        "themes": [
+            {
+                "label": "Merbivore Soft",
+                "uiTheme": "vs-dark",
+                "path": "./themes/merbivore-soft-color-theme.json"
+            }
+        ]
+    },
+    "license": "MIT"
+}
